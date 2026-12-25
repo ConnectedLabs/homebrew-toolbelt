@@ -9,26 +9,26 @@
 class Toolbelt < Formula
   desc "Requirements, supply and execution for a component's own build"
   homepage "https://github.com/ConnectedLabs/toolbelt"
-  version "0.1.8"
+  version "0.1.9"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/ConnectedLabs/toolbelt/releases/download/toolbelt-v0.1.8/toolbelt-0.1.8-darwin-arm64.tar.gz"
-      sha256 "e34101413d4218fe1d3d6b25621481abb30116747a094961650abb0f7d08033c"
+      url "https://github.com/ConnectedLabs/toolbelt/releases/download/toolbelt-v0.1.9/toolbelt-0.1.9-darwin-arm64.tar.gz"
+      sha256 "b12333ad1f99f50796db52008a658d3d3d78d5df0ba904d9fe85741d0280ce54"
     else
-      url "https://github.com/ConnectedLabs/toolbelt/releases/download/toolbelt-v0.1.8/toolbelt-0.1.8-darwin-amd64.tar.gz"
-      sha256 "327b3f261d0c2572a28b08fcbf8ad8c5514e973ac0d51bfe6328a2921d9f155f"
+      url "https://github.com/ConnectedLabs/toolbelt/releases/download/toolbelt-v0.1.9/toolbelt-0.1.9-darwin-amd64.tar.gz"
+      sha256 "96a271eda843ca8652ddccafcc3737871538a51eddd4de25c8885df20ef5e1bb"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/ConnectedLabs/toolbelt/releases/download/toolbelt-v0.1.8/toolbelt-0.1.8-linux-arm64.tar.gz"
-      sha256 "62b08170d578f03740cb33f8909efa07e86108ed75e78ecf8207c7a816b1885b"
+      url "https://github.com/ConnectedLabs/toolbelt/releases/download/toolbelt-v0.1.9/toolbelt-0.1.9-linux-arm64.tar.gz"
+      sha256 "f18f1356df09a18bd16d6347ef3b78c9c09558bac79ba55e68073e257cfb49ad"
     else
-      url "https://github.com/ConnectedLabs/toolbelt/releases/download/toolbelt-v0.1.8/toolbelt-0.1.8-linux-amd64.tar.gz"
-      sha256 "7b095c73fc0c4200ae5b75521a9556b51089ada2a84c4fcbc4ab16140d3cdf0b"
+      url "https://github.com/ConnectedLabs/toolbelt/releases/download/toolbelt-v0.1.9/toolbelt-0.1.9-linux-amd64.tar.gz"
+      sha256 "d4c9b31c14e55c215bd4de3a6e40fba60c1d087e76c4e5b4a8f01efb4a5cd049"
     end
   end
 
@@ -41,7 +41,7 @@ class Toolbelt < Formula
         "provider_repository": "ConnectedLabs/internal-sdlc-tooling",
         "provider_ref": "main",
         "operator": "ConnectedLabs",
-        "setup_access_probe": "ConnectedLabs/toolbelt/setup-access-probe@99d44f596b0acfd96ac3b9cad0e40fad2cfa84bf # toolbelt-v0.1.8"
+        "setup_access_probe": "ConnectedLabs/toolbelt/setup-access-probe@bc1ada94068f981a150866302ae5ae72406adc48 # toolbelt-v0.1.9"
       }
     JSON
     (pkgshare/"sets").mkpath
